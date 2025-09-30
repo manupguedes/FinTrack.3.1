@@ -498,11 +498,6 @@ function LoginModal({
   );
 }
 
-// Os demais modais (RegisterModal, ForgotPasswordModal) permanecem com a mesma lógica,
-// mas com as classes de estilo atualizadas para usar a nova paleta.
-// Por brevidade, mantive apenas o LoginModal estilizado aqui.
-// Você pode aplicar o mesmo padrão aos outros modais (substituir blue → teal, gray → slate, etc.)
-
 function RegisterModal({ onClose, onLogin, onRegister, onSocialLogin, loading }: any) {
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
